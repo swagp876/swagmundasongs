@@ -1,4 +1,6 @@
 {
+  "introImage": "appintro.png",
+  "introImageEnabled": true,
   "songs": [
     {
       "title": "Noone Can Stop Swag Munda's Try",
