@@ -111,6 +111,12 @@
       "title": "Akhan Teriyan Te Marda Ae Zamana Soniye",
       "audio": "22akhan.mp3",
       "art": "22akhan.png"
+    },
+    {
+      "title": "Soniye Dubb Gaye Ne Taare",
+      "audio": "23beat.mp3",
+      "art": "23beat.png",
+      "category": "storybeat"
     }
   ],
   "community": [],
