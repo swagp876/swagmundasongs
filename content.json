@@ -117,7 +117,12 @@
       "audio": "23beat.mp3",
       "art": "23beat.png",
       "category": "storybeat"
-    }
+    },
+    {
+    "title": "Husn Tera Yaar Soniye",
+    "audio": "24husn.mp3",
+    "art": "24husn.png"
+  }
   ],
   "community": [],
   "learn": [],
