@@ -122,7 +122,13 @@
     "title": "Husn Tera Yaar Soniye",
     "audio": "24husn.mp3",
     "art": "24husn.png"
-  }
+    },
+    {
+  "title": "Mohabbat Chhad Ti",
+  "audio": "25mohabat.mp3",
+  "art": "25mohabat.png",
+  "category": "storybeat"
+}
   ],
   "community": [],
   "learn": [],
